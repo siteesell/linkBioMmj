@@ -1,0 +1,26 @@
+@media (max-width: 500px) {
+    .container{
+        width: 90%;
+    }
+
+    #capa_pc{
+        display: none;
+    }
+
+    #capa_cll{
+        display: block;
+    }
+
+    #nome_mmj{
+        margin-top: -120px;
+        width: 300px;
+    }
+
+    body{
+        background-image: url(img/back_cll.png);
+    }
+
+    header p{
+        margin: 0 0 10px 0;
+    }
+}
